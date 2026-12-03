@@ -1,0 +1,17 @@
+# Notes personnelles
+Logs.txt
+
+# Fichiers temporaires
+*.tmp
+*.log
+
+# Blender
+*.blend1
+*.blend2
+
+# Système Windows
+Thumbs.db
+Desktop.ini
+
+# VS Code
+.vscode/
