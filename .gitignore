@@ -1,9 +1,15 @@
+
 # Notes personnelles
 Logs.txt
 
 # Fichiers temporaires
 *.tmp
 *.log
+
+# Dépendances et compilation
+node_modules/
+dist/
+tunnel-temp/
 
 # Blender
 *.blend1

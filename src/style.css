@@ -1,0 +1,66 @@
+
+/* ========================================
+   TUNNEL QUIZ - BASE GRAPHIQUE
+   ======================================== */
+
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #ffffff;
+  background: #080b18;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Réinitialisation générale */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+/* Application plein écran */
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background: #080b18;
+}
+
+/* Zone d'affichage du jeu */
+
+#app {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+/* Affichage 3D Three.js */
+
+canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  outline: none;
+}
+
+/* Adaptation mobile */
+
+@media (max-width: 768px) {
+  #app {
+    width: 100%;
+    height: 100%;
+  }
+}
